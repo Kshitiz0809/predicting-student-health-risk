@@ -1,0 +1,13 @@
+{
+  "best_value": 0.9514323856041328,
+  "best_params": {
+    "max_depth": 7,
+    "learning_rate": 0.14881747741031284,
+    "subsample": 0.7901082824642266,
+    "colsample_bytree": 0.5855952756420285,
+    "min_child_weight": 0.21145320971734247,
+    "gamma": 0.0004815202258288656,
+    "reg_alpha": 0.00942369404063374,
+    "reg_lambda": 3.9989259051596933
+  }
+}

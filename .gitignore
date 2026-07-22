@@ -1,0 +1,21 @@
+.claude/
+
+# raw/competition data, predictions, and cached intermediates - not needed to review the code
+*.csv
+*.npy
+*.pkl
+*.xls
+*.joblib
+*.log
+
+autogluon_models/
+catboost_info/
+
+# pulled from other Kaggle users' public kernels for the crowd-blend - not this project's own work
+external_data/
+external_notebooks/
+kaggle_kernels/public_outputs/
+kaggle_kernels/research_leads/
+
+__pycache__/
+.ipynb_checkpoints/

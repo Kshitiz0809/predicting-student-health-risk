@@ -1,0 +1,13 @@
+{
+  "id": "kshitizsharma08/s6e7-autogluon",
+  "title": "s6e7-autogluon",
+  "code_file": "script.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "competition_sources": ["playground-series-s6e7"],
+  "dataset_sources": [],
+  "kernel_sources": []
+}
